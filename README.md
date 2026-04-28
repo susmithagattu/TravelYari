@@ -1,2 +1,2 @@
-# TravelYari
+# build and deploy
 
